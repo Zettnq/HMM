@@ -1,5 +1,3 @@
-By @zettnq aka @zettnquant $$$ Ice 9 $$$ @iceninetrading
-
 This is a test (v1) Hidden Markov Models 1d timeframe candle prediction instrument for BTCUSDT 
 
 It uses a 1d t discrete state to predict the t+1 state and candle direction, so have no economical sense and ability to generate alpha 
